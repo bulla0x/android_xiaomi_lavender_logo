@@ -26,13 +26,13 @@ Open a terminal in the folder containing the script and images.
 On Windows:
 
 ```bash
-py raphael_logo.py
+py lavender_logo.py
 ```
 
 On Linux or if the first command does not work:
 
 ```bash
-python3 raphael_logo.py
+python3 lavender_logo.py
 ```
 
 The script creates `logo_lavender_by_BULLA.img` in the same folder.
